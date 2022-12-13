@@ -77,6 +77,25 @@ function rotationRound(){
 ```
 Nu is het tijd voor JavaScript. Zoals je in het eerdere voorbeeld kan zien heb ik de class rotation niet toegevoegd aan de HTML. Dit kan je doen met JavaScript. Eerst maar je een variabele die het HTML element selecteerd waar je de class aan toe wilt voegen: `let interactionRotation = document.querySelector('a:nth-of-type(1)')`. Daarna koppel je hieraan een actie met addEventListener: `interactionRotation.addEventListener('click', rotationRound)`, hier verwijst rotationRound naar de functie die zo heet. Dus door te klikken wordt deze functie in gang gezet. In de functie wordt een CSS class toegevoegd aan de HTML knop. Hierdoor wordt wat we in de CSS hadden geschreven uitgevoerd. Dankzij de animationend wordt aan het eind van de animatie de functie nog eens uitgevoerd die de class weer weghaald uit de HTML. Hierdoor wordt de animatie weer gelijk in gang gezet als je de 2e keer drukt.
 
+
+Tijdens het bouwen van alle knoppen spiekte ik soms eventjes bij mijn vorige knoppen hun code. Wat ik erg moeilijk vond was om knop 3 als een soort voetbal tegen de muren aan te laten stuiteren. Het is niet helemaal geworden zoals ik het wilde, maar wel een beetje. Ik snap nog niet goed hoe translateY en translateX precies werken in combinatie met rem. Ik snap rem gewoon nog niet zo goed.
+
+```CSS
+@keyframes footbal{
+  0%   {
+    transform:rotate(0deg);
+  }
+  25%  {
+    transform:translateY(20rem) translateX(-26.3rem) rotate(100deg);
+  }
+  50% {
+    transform:translateY(35rem) translateX(26rem) rotate(360deg);
+  }
+  100% {
+    transform:rotate(360deg)
+  }
+```
+
 ## Integreren
 
 Ik heb de code die ik geschreven heb gecommit naar Github, helaas las ik te laat dat je na elk gemaakte user event even moest comitten en pushen. Dit heb ik dus niet gedaan, maar ik heb wel dmv comments heel duidelijk staan welke code bij welke knop hoort.
