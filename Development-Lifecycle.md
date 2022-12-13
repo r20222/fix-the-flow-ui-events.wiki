@@ -37,6 +37,8 @@ Bij het bouwen heb ik in het begin nog een beetje gespiekt bij het voorbeeld. Ik
 ```HTML
 <a href="#frontend">Frontend</a>
 ```
+Hierboven staat de knop in HTML die we gaan laten ronddraaien als je erop klikt.
+
 
 ```CSS
 /* animatie 1 */
@@ -58,6 +60,12 @@ a:nth-of-type(1) {
 }
 ```
 
+Hierboven in de CSS selecteer ik deze knop met de nth-of-type, dit doe ik vervolgens ook in de Javascript.
+Je geeft het in de CSS de `position:relative` omdat je wilt dat de knop zich relatief van de andere knoppen gaat gedragen.
+Ik heb een class rotation gemaakt. Hierin verwijs ik met `animation-name: rotation` naar de keyframe rotation die ik heb gedefinieerd. de animatie mag 1.2 seconden duren, en door `animation-iteration-count: 1;` wordt de keyframe maar 1 keer uitgevoerd.
+In de keyframe staat de animatie beschreven die uitgevoerd moet gaan worden. In dit geval gaat deze een rondje draaien. Met scale zou je de knop nog eventueel groter of kleiner kunnen laten worden.
+
+
 ```JS
 // eerste button
 let interactionRotation = document.querySelector('a:nth-of-type(1)')
@@ -67,6 +75,9 @@ function rotationRound(){
   interactionRotation.classList.toggle('rotation')
 }
 ```
+Nu is het tijd voor JavaScript. Zoals je in het eerdere voorbeeld kan zien heb ik de class rotation niet toegevoegd aan de HTML. Dit kan je doen met JavaScript. Eerst maar je een variabele die het HTML element selecteerd waar je de class aan toe wilt voegen: `let interactionRotation = document.querySelector('a:nth-of-type(1)')`. Daarna koppel je hieraan een actie met addEventListener: `interactionRotation.addEventListener('click', rotationRound)`, hier verwijst rotationRound naar de functie die zo heet. Dus door te klikken wordt deze functie in gang gezet. In de functie wordt een CSS class toegevoegd aan de HTML knop. Hierdoor wordt wat we in de CSS hadden geschreven uitgevoerd.
+
+
 
 ## Integreren
 ## Testen
