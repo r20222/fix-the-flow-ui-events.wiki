@@ -8,7 +8,7 @@ Het analyseren van de opdracht begon al bij de les die we kregen van Justus. Dan
 ![IMG_20221213_142829 2602](https://user-images.githubusercontent.com/101579892/207334339-0cbbbc07-1b17-4432-bbe1-e871c4b70580.jpg)
 ![IMG_20221213_142815 2601](https://user-images.githubusercontent.com/101579892/207334440-f7f4937e-427b-4d15-8e5b-3a963b0e5bfb.jpg)
 
-Hierboven heb ik 10 schetsen gemaakt van acties die de knoppen zouden kunnen gaan uitvoeren. 
+Hierboven heb ik 10 schetsen gemaakt van acties die de knoppen zouden kunnen gaan uitvoeren.
 
 knop 1: Als je op de button klikt dan draait deze een rondje.
 
@@ -31,5 +31,42 @@ knop 9: Als je met de muis over deze knop heen gaat dan komen er een soort disco
 knop 10: als je met de muis op de knop staat en je gebruikt dan het muiswiel dan wordt het een vierkant.
 
 ## Bouwen
+
+Bij het bouwen heb ik in het begin nog een beetje gespiekt bij het voorbeeld. Ik snapte al hoe toggle een class toevoegd en weghaald in de HTML maar CSS Keyframes waren nog helemaal nieuw voor mij. Ook animationend in Javascript was nieuw voor mij. Hieronder ga ik een knop uitleggen met code voorbeeld, knop1:
+
+```HTML
+<a href="#frontend">Frontend</a>
+```
+
+```CSS
+/* animatie 1 */
+a:nth-of-type(1) {
+  position: relative;
+}
+.rotation{
+  animation-name: rotation;
+  animation-duration: 1.2s;
+  animation-iteration-count: 1;
+}
+@keyframes rotation{
+  0% {
+    transform: rotate( 0deg ) scale( 1 );
+  }
+  100% {
+    transform: rotate( 360deg ) scale( 1 );
+}
+}
+```
+
+```JS
+// eerste button
+let interactionRotation = document.querySelector('a:nth-of-type(1)')
+interactionRotation.addEventListener('click', rotationRound)
+interactionRotation.addEventListener('animationend', rotationRound)
+function rotationRound(){
+  interactionRotation.classList.toggle('rotation')
+}
+```
+
 ## Integreren
 ## Testen
