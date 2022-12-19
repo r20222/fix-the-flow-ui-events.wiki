@@ -31,7 +31,7 @@ knop 9: Als je met de muis over deze knop heen gaat dan komen er een soort disco
 knop 10: als je met de muis op de knop staat en je gebruikt dan het muiswiel dan wordt het een vierkant.
 
 
-![IMG_20221218_113559 2612](https://user-images.githubusercontent.com/101579892/208442346-008e71e6-eeb3-48bb-87c6-456f07d7435d.jpg)
+![IMG_20221218_113559 2612](https://user-images.githubusercontent.com/101579892/208442346-008e71e6-eeb3-48bb-87c6-456f07d7435d.jpg 'width:200')
 
 Knop 11: Als je op deze knop klikt dan wordt deze een paar keer groter en kleiner met verschillende kleuren.
 
