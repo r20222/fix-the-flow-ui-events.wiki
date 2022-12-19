@@ -45,7 +45,8 @@ Knop 14: Als je klikt op deze knop wordt deze groter en krijgt een dubbele borde
 
 Knop 15: Als je klikt op deze knop dan verdwijnt deze omdat deze zo klein wordt, daarna komt deze weer terug.
 
-![IMG_20221218_113620 2614](https://user-images.githubusercontent.com/101579892/208444571-f6be805e-c284-4e1b-a055-0090e0964455.jpg)
+
+<img src="https://user-images.githubusercontent.com/101579892/208444571-f6be805e-c284-4e1b-a055-0090e0964455.jpg" width="200"/>
 
 Knop 16: Na het klikken op deze knop beweegt de tekst naar voren waardoor hij bijna uit de button verdwijnt.
 
