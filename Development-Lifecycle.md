@@ -30,6 +30,38 @@ knop 9: Als je met de muis over deze knop heen gaat dan komen er een soort disco
 
 knop 10: als je met de muis op de knop staat en je gebruikt dan het muiswiel dan wordt het een vierkant.
 
+
+![IMG_20221218_113559 2612](https://user-images.githubusercontent.com/101579892/208442346-008e71e6-eeb3-48bb-87c6-456f07d7435d.jpg)
+
+Knop 11: Als je op deze knop klikt dan wordt deze een paar keer groter en kleiner met verschillende kleuren.
+
+![IMG_20221218_113606 2613](https://user-images.githubusercontent.com/101579892/208442697-8d4be336-a59d-4f3d-98e1-8415c681391b.jpg)
+
+Knop 13: Als je klikt op deze knop dan wordt deze kleiner en veranderd in een bal en rolt dan van de pagina af waarna deze terugrolt.
+
+![IMG_20221218_113833 2610](https://user-images.githubusercontent.com/101579892/208444018-a684b955-167f-4084-ad4e-69a5eb9f7199.jpg)
+
+Knop 14: Als je klikt op deze knop wordt deze groter en krijgt een dubbele border.
+
+Knop 15: Als je klikt op deze knop dan verdwijnt deze omdat deze zo klein wordt, daarna komt deze weer terug.
+
+![IMG_20221218_113620 2614](https://user-images.githubusercontent.com/101579892/208444571-f6be805e-c284-4e1b-a055-0090e0964455.jpg)
+
+Knop 16: Na het klikken op deze knop beweegt de tekst naar voren waardoor hij bijna uit de button verdwijnt.
+
+Knop 17: Na het klikken verdwijnt de tekst bijna helemaal naar onderen.
+
+![IMG_20221218_113624 2611](https://user-images.githubusercontent.com/101579892/208445012-9f789429-afc9-4d1d-8ea4-af33cff06c45.jpg)
+
+Knop 18: Nadat je op deze knop hebt geklikt wordt de tekst erin zo groot dat deze uit de knop treed.
+
+Knop 19: Nadat je klikt op deze kno verdwijnt deze en komt dan weer vanaf onder naar boven tevoorschijn.
+
+![IMG_20221219_151434 2616](https://user-images.githubusercontent.com/101579892/208445577-79650d48-d41b-4eff-88e3-965602f0ebfc.jpg)
+
+Knop 20: Na het klikken veranderd de tekst in code.
+
+
 ## Bouwen
 
 Bij het bouwen heb ik in het begin nog een beetje gespiekt bij het voorbeeld. Ik snapte al hoe toggle een class toevoegd en weghaald in de HTML maar CSS Keyframes waren nog helemaal nieuw voor mij. Ook animationend in Javascript was nieuw voor mij. Hieronder ga ik een knop uitleggen met code voorbeeld, knop1:
